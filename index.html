@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Маша.exe</title>
+
+    <style>
+        body {
+            background: #080808;
+            color: white;
+            font-family: Arial, sans-serif;
+            text-align: center;
+            padding-top: 80px;
+        }
+
+        h1,
+        h2 {
+            color: red;
+            text-shadow: 0 0 15px red;
+        }
+
+        input {
+            padding: 12px;
+            margin: 10px;
+            background: #111;
+            color: white;
+            border: 1px solid red;
+        }
+
+        button {
+            padding: 12px 25px;
+            background: red;
+            color: white;
+            border: none;
+            cursor: pointer;
+        }
+
+        #site {
+            display: none;
+        }
+        nav {
+    margin: 30px 0;
+}
+
+nav a {
+    color: red;
+    text-decoration: none;
+    margin: 0 10px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: white;
+    text-shadow: 0 0 10px red, 0 0 25px red;
+}
+
+section {
+    min-height: 500px;
+    padding: 100px 20px;
+}
+
+h2 {
+    color: red;
+    text-shadow: 0 0 15px red;
+}
+html {
+    scroll-behavior: smooth;
+}
+.main-art {
+    animation: glow 2s infinite alternate;
+}
+
+@keyframes glow {
+    from {
+        filter: drop-shadow(0 0 10px red);
+    }
+
+    to {
+        filter: drop-shadow(0 0 35px red)
+                drop-shadow(0 0 60px red);
+    }
+}
+.marquee {
+    color: red;
+    border-top: 1px solid red;
+    border-bottom: 1px solid red;
+    padding: 10px;
+    margin: 30px 0;
+    overflow: hidden;
+    white-space: nowrap;
+}
+    </style>
+</head>
+
+<body>
+
+    <!-- ЭКРАН С ДАТОЙ -->
+
+    <div id="gate">
+
+        <h2>как вы думаете когда йа встречусь с аллахам</h2>
+
+        <p>только аллах знает </p>
+
+        <input type="date" id="birthdate">
+
+        <br>
+
+        <button onclick="enterSite()">ВВЕСТИ</button>
+
+    </div>
+
+
+    <!-- САМ САЙТ -->
+
+    <div id="site">
+        <nav>
+            <a href="#суецед"> ЙА ПОНОЮ ЕЩЕ ТУТ ЧТО Я ГАВНО ЖИЗНЬ ГАВНО</a>
+            <a href="#кот ">АГРЭСТ</a>
+            <a href="#мои произведения">ГОВНО МОЧА</a>
+            <a href="#лоси">ЛОСИ</a>
+            <a href="#platok">ПЛАТОК</a>
+        </nav>
+
+        <h1>МАША гавно</h1>
+
+        <img class="main-art" src="MASHA.png" alt="мой рисунок" width="600">
+        <div class="marquee"> я хочу убить себя </div>
+        <section id="суецед">
+            <h2>суецед</h2>
+            <img src="tt.jpg" alt="суецид" width="300">
+            <p>ПРИВЕТ Я РЕШИЛА ЧТО ТИК ТОК СЛИШКОМ ФОРС ВЕСТИ ТЕПЕРЬ
+                ВЫ МОЖЕТЕ ЗА МНОЙ НАБЛЮДАТЬ ЧЕРЕЗ САЙТ</p>
+        </section>
+
+        <section id="кот">
+            <h2>кот</h2>
+            <img src="cat.jpg" alt="кот" width="300">
+            <p>АГРЭСТ</p>
+        </section>
+
+        <section id="мои произведения">
+            <h2>мои произведения</h2>
+            <p>ГОВНО МОЧА ЛУЧШАЯ ПЕСНЯ НА СВЕТЕ
+               <iframe width="100%" height="300" scrolling="no" frameborder="no" allow="autoplay; encrypted-media" src="https://w.soundcloud.com/player/?url=https%3A//api.soundcloud.com/tracks/soundcloud%253Atracks%253A2090634348&color=%23897b69&auto_play=false&hide_related=false&show_comments=true&show_user=true&show_reposts=false&show_teaser=true&visual=true"></iframe><div style="font-size: 10px; color: #cccccc;line-break: anywhere;word-break: normal;overflow: hidden;white-space: nowrap;text-overflow: ellipsis; font-family: Interstate,Lucida Grande,Lucida Sans Unicode,Lucida Sans,Garuda,Verdana,Tahoma,sans-serif;font-weight: 100;"><a href="https://soundcloud.com/popka-kaktusa" title="попка кактуса" target="_blank" style="color: #cccccc; text-decoration: none;">попка кактуса</a> · <a href="https://soundcloud.com/popka-kaktusa/govno-mocha" title="говно моча" target="_blank" style="color: #cccccc; text-decoration: none;">говно моча</a></div>
+        </section>
+
+        <section id="лоси">
+            <h2>лоси</h2>
+            <p>ТУТ БУДУТ ЛОСИ НО Я ПОКА НЕ ВИДЕЛА НИ ОДНОГО ЛОСЯ</p>
+        </section>
+
+        <section id="platok">
+            <h2>платок</h2>
+            <p>эта паддержка если каму та не понрав мой САЙТ!!!!!!!!!</p>
+            <p> тг @vnslsi номер для рекламы +888 97 46 16 91 1 </p>
+        </section>
+
+
+        <p>Я неннавижу себя и свою жизнь
+            у меня никого не осталось кроме аллаха.</p>
+
+    </div>
+
+
+
+    <script>
+        function enterSite() {
+
+            const date = document.getElementById("birthdate").value;
+
+            if (date === "") {
+                return;
+            }
+
+            document.getElementById("gate").style.display = "none";
+            document.getElementById("site").style.display = "block";
+
+        }
+    </script>
+
+</body>
+
+</html>
